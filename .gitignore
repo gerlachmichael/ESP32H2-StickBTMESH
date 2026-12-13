@@ -1,0 +1,7 @@
+.pio/
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch
+# Export enthaelt NetKey/AppKey/Device Keys
+JungHome*.json
+*.log
